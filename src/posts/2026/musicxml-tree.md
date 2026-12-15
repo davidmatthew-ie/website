@@ -3,7 +3,7 @@ title: An Interactive MusicXML Element Tree
 slug: musicxml-tree
 date: 2026-02-11
 description: A prototype for an interactive MusicXML element tree that collapses and expands to aid exploration.
-tags: ['x', 'Music', 'MusicXML']
+tags: ['Music', 'MusicXML']
 ---
 
 When writing my <a href="/tag/musicxml">tutorial series on MusicXML</a>, I found myself regularly clicking around the MusicXML element tree <a href="https://www.w3.org/2021/06/musicxml40/musicxml-reference/element-tree/" target="_blank">on the W3C docs site</a>, dearly wishing I could individually expand and collapse the elements to better explore the spec and get a feel of how everything fit together. Once you're a few levels deep it's easy to lose your conceptual grasp on where you are and how the elements (the many many elements!) relate to each other.

@@ -3,7 +3,7 @@ title: "How to Launch an AppImage from the Ubuntu Sidebar"
 slug: how-to-launch-an-appimage-ubuntu
 date: 2023-12-23
 updated: 2024-09-18
-tags: ['x', 'Linux']
+tags: ['Linux']
 description: In this quick tutorial, we'll cover how to launch an AppImage file - complete with nice icon - from the favourites sidebar in Ubuntu.
 ---
 

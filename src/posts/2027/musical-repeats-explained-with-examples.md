@@ -3,7 +3,7 @@ title: Musical Repeats Explained with Interactive Examples
 description: Repeats have always confounded me so in this piece I resolve to cover them comprehensively.
 date: 2026-07-09
 slug: draft-3
-tags: ['x', 'Music', 'Composition']
+tags: ['Music', 'Composition']
 draft: true
 ---
 

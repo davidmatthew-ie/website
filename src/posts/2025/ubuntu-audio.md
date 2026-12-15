@@ -2,7 +2,7 @@
 title: Optimising Ubuntu for Audio and Music Production
 slug: optimising-ubuntu-for-audio-and-music-production
 date: 2025-03-01
-tags: ['x', 'Music', 'Linux']
+tags: ['Music', 'Linux']
 description: In this short post I'll share how I configured Ubuntu 24.04 LTS for music production, and why I chose this option over Ubuntu Studio.
 ---
 

@@ -3,7 +3,7 @@ title: "Creating an Oscilloscope with JavaScript and the Web Audio API"
 slug: creating-an-oscilloscope-with-javascript
 date: 2022-05-12
 updated: 2025-07-01
-tags: ['x', 'JavaScript', 'Web Audio']
+tags: ['JavaScript', 'Web Audio']
 description: A fun tutorial teaching you how to create an oscilloscope with plain JavaScript and the Web Audio API.
 ---
 
